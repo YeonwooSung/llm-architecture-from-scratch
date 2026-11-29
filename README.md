@@ -33,3 +33,10 @@ Implementing LLM architectures from scratch for deep understanding of modern LLM
 | [Mistral Large 3](./mistral_3_large/) | 673B-A41B | Text | RMSNorm | YaRN RoPE | Multi-head Latent Attention (causal) | ✅ |
 
 ## In progress
+
+- Nemotron 3 Nano (30B-A3B)
+- Xiaomi MiMo-V2-Flash (309B)
+- GLM-4.7 (355B)
+- Arcee AI Trinity Large (400B)
+- Kimi K2.5 (1T)
+- LongCat-Flash-Lite (68.5B-A3B)
